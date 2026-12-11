@@ -31,24 +31,27 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Elegy for the End",
         "The First Great Magic",
+        "Elegy for the End",
         "Skyward Harp",
+        "Aqua Simulacra",
         "Favonius Warbow"
       ],
       "artifacts": [
+        "Shimenawa's Reminiscence",
+        "Crimson Witch of Flames",
         "Noblesse Oblige",
-        "Wanderer's Troupe",
-        "Crimson Witch of Flames"
+        "Wanderer's Troupe"
       ],
       "talentPriority": [
-        "E.Burst",
-        "N.Attack"
+        "N.Attack",
+        "E.Skill",
+        "E.Burst"
       ],
       "constellationPriority": [
         "C1",
-        "C2",
-        "C4"
+        "C4",
+        "C6"
       ],
       "party": [
         {
@@ -56,8 +59,8 @@
           "members": ["Amber", "Xingqiu", "Bennett", "Kaedehara Kazuha"]
         },
         {
-          "reaction": "Melt",
-          "members": ["Amber", "Rosaria", "Bennett", "Sucrose"]
+          "reaction": "Overload",
+          "members": ["Amber", "Raiden Shogun", "Bennett", "Kaedehara Kazuha"]
         },
         {
           "reaction": "Overload",
@@ -95,12 +98,15 @@
       ],
       "weapons": [
         "Thrilling Tales of Dragon Slayers",
+        "Everlasting Moonglow",
         "Prototype Amber",
-        "Everlasting Moonglow"
+        "Favonius Codex",
+        "Skyward Atlas"
       ],
       "artifacts": [
-        "Ocean Hued Clam",
+        "Ocean-Hued Clam",
         "Maiden Beloved",
+        "Scroll of the Hero of Cinder City",
         "Noblesse Oblige"
       ],
       "talentPriority": [
@@ -159,11 +165,13 @@
         "Aquila Favonia",
         "Skyward Blade",
         "Favonius Sword",
-        "Sapwood Blade"
+        "The Alley Flash"
       ],
       "artifacts": [
         "Noblesse Oblige",
-        "Instructor"
+        "Scroll of the Hero of Cinder City",
+        "Instructor",
+        "Deepwood Memories"
       ],
       "talentPriority": [
         "E.Burst",
@@ -218,15 +226,17 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Beacon of the Reed Sea",
         "Wolf's Gravestone",
-        "Serpent Spine",
+        "Beacon of the Reed Sea",
         "Redhorn Stonethresher",
-        "Prototype Archaic"
+        "The Unforged",
+        "Serpent Spine"
       ],
       "artifacts": [
         "Crimson Witch of Flames",
-        "Marechaussee Hunter"
+        "Marechaussee Hunter",
+        "Gilded Dreams",
+        "Lavawalker"
       ],
       "talentPriority": [
         "N.Attack",
@@ -249,8 +259,8 @@
           "members": ["Diluc", "Xingqiu", "Bennett", "Kaedehara Kazuha"]
         },
         {
-          "reaction": "Melt",
-          "members": ["Diluc", "Rosaria", "Bennett", "Sucrose"]
+          "reaction": "Overload",
+          "members": ["Diluc", "Chevreuse", "Fischl", "Bennett"]
         }
       ]
     },
@@ -283,25 +293,25 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "The Stringless",
         "Polar Star",
+        "The Daybreak Chronicles",
         "Aqua Simulacra",
-        "Skyward Harp",
-        "Alley Hunter"
+        "Thundering Pulse",
+        "The Stringless"
       ],
       "artifacts": [
         "Golden Troupe",
+        "A Day Carved From Rising Winds",
         "Thundering Fury"
       ],
       "talentPriority": [
         "E.Skill",
-        "E.Burst",
-        "N.Attack"
+        "E.Burst"
       ],
       "constellationPriority": [
         "C6",
         "C3",
-        "C5"
+        "C1"
       ],
       "party": [
         {
@@ -314,7 +324,7 @@
         },
         {
           "reaction": "Overload",
-          "members": ["Fischl", "Chevreuse", "Bennett", "Beidou"]
+          "members": ["Fischl", "Arlecchino", "Chevreuse", "Bennett"]
         }
       ]
     },
@@ -347,15 +357,16 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
+        "Primordial Jade Cutter",
+        "Freedom-Sworn",
+        "Skyward Blade",
         "Favonius Sword",
-        "Amenoma Kageuchi",
-        "Freedom Sworn",
-        "Skyward Blade"
+        "Aquila Favonia"
       ],
       "artifacts": [
         "Viridescent Venerer",
         "Noblesse Oblige",
-        "Song of Days Past"
+        "2pc Viridescent Venerer + 2pc Noblesse Oblige"
       ],
       "talentPriority": [
         "E.Burst",
@@ -412,8 +423,9 @@
       "weapons": [
         "Mistsplitter Reforged",
         "Primordial Jade Cutter",
+        "Light of Foliar Incision",
         "Haran Geppaku Futsu",
-        "Favonius Sword"
+        "Absolution"
       ],
       "artifacts": [
         "Blizzard Strayer",
@@ -433,7 +445,7 @@
       "party": [
         {
           "reaction": "Freeze",
-          "members": ["Kaeya", "Chongyun", "Xingqiu", "Sucrose"]
+          "members": ["Kaeya", "Furina", "Ayaka", "Escoffier"]
         },
         {
           "reaction": "Melt",
@@ -474,38 +486,39 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Lost Prayer to the Sacred Winds",
         "The Widsith",
-        "Skyward Atlas",
+        "Lost Prayer to the Sacred Winds",
+        "Tome of the Eternal Flow",
+        "Surf's Up",
         "Dodoco Tales"
       ],
       "artifacts": [
-        "Crimson Witch of Flames",
         "Marechaussee Hunter",
+        "Crimson Witch of Flames",
         "Wanderer's Troupe"
       ],
       "talentPriority": [
         "N.Attack",
-        "E.Burst",
-        "E.Skill"
+        "E.Skill",
+        "E.Burst"
       ],
       "constellationPriority": [
         "C2",
-        "C4",
+        "C1",
         "C6"
       ],
       "party": [
         {
-          "reaction": "Hexerei",
-          "members": ["Klee", "Durin", "Sucrose", "Prune"]
+          "reaction": "Mono Pyro",
+          "members": ["Klee", "Bennett", "Mavuika", "Xilonen"]
         },
         {
           "reaction": "Vaporize",
           "members": ["Klee", "Xingqiu", "Yelan", "Bennett"]
         },
         {
-          "reaction": "Mono Pyro",
-          "members": ["Klee", "Xiangling", "Kaedehara Kazuha", "Bennett"]
+          "reaction": "Overload",
+          "members": ["Klee", "Fischl", "Kujou Sara", "Chevreuse"]
         }
       ]
     },
@@ -603,14 +616,15 @@
       ],
       "weapons": [
         "Thrilling Tales of Dragon Slayers",
+        "Prototype Amber",
         "Favonius Codex",
-        "The Widsith",
+        "Blackcliff Agate",
         "Skyward Atlas"
       ],
       "artifacts": [
         "Noblesse Oblige",
-        "Emblem of Severed Fate",
-        "Tenacity of the Millelith"
+        "Tenacity of the Millelith",
+        "Emblem of Severed Fate"
       ],
       "talentPriority": [
         "E.Burst",
@@ -619,20 +633,20 @@
       "constellationPriority": [
         "C1",
         "C4",
-        "C2"
+        "C6"
       ],
       "party": [
         {
-          "reaction": "Freeze",
-          "members": ["Mona", "Ganyu", "Diona", "Venti"]
+          "reaction": "Vaporize",
+          "members": ["Mona", "Mualani", "Sucrose", "Mavuika"]
         },
         {
           "reaction": "Vaporize",
-          "members": ["Mona", "Xiangling", "Bennett", "Sucrose"]
+          "members": ["Mona", "Arlecchino", "Bennett", "Yelan"]
         },
         {
-          "reaction": "Electro Charged",
-          "members": ["Mona", "Beidou", "Fischl", "Sucrose"]
+          "reaction": "Freeze",
+          "members": ["Mona", "Skirk", "Escoffier", "Furina"]
         }
       ]
     },
@@ -668,11 +682,13 @@
         "Redhorn Stonethresher",
         "Serpent Spine",
         "Whiteblind",
+        "Skyward Pride",
         "Favonius Greatsword"
       ],
       "artifacts": [
         "Husk of Opulent Dreams",
-        "Marechaussee Hunter"
+        "Marechaussee Hunter",
+        "Gladiator's Finale"
       ],
       "talentPriority": [
         "N.Attack",
@@ -680,9 +696,9 @@
         "E.Skill"
       ],
       "constellationPriority": [
-        "C1",
         "C6",
-        "C5"
+        "C1",
+        "C2"
       ],
       "party": [
         {
@@ -729,9 +745,10 @@
       ],
       "weapons": [
         "Wolf's Gravestone",
+        "Song of Broken Pines",
         "Serpent Spine",
         "Beacon of the Reed Sea",
-        "Snow Tombed Starsilver"
+        "Snow-Tombed Starsilver"
       ],
       "artifacts": [
         "Gilded Dreams",
@@ -744,9 +761,9 @@
         "E.Skill"
       ],
       "constellationPriority": [
-        "C4",
         "C6",
-        "C2"
+        "C4",
+        "C1"
       ],
       "party": [
         {
@@ -754,7 +771,7 @@
           "members": ["Razor", "Fischl", "Diona", "Rosaria"]
         },
         {
-          "reaction": "Thundering Furry",
+          "reaction": "Thundering Fury",
           "members": ["Razor", "Xingqiu", "Nahida", "Bennett"]
         },
         {
@@ -792,8 +809,9 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Sacrificial Fragments",
         "A Thousand Floating Dreams",
+        "Wandering Evenstar",
+        "Sacrificial Fragments",
         "Thrilling Tales of Dragon Slayers",
         "Favonius Codex"
       ],
@@ -802,12 +820,12 @@
         "Instructor"
       ],
       "talentPriority": [
-        "E.Burst",
-        "E.Skill"
+        "E.Skill",
+        "E.Burst"
       ],
       "constellationPriority": [
-        "C1",
         "C6",
+        "C1",
         "C2"
       ],
       "party": [
@@ -821,7 +839,7 @@
         },
         {
           "reaction": "Aggravate",
-          "members": ["Sucrose", "Fischl", "Beidou", "Dendro Traveler"]
+          "members": ["Sucrose", "Fischl", "Beidou", "Traveler"]
         }
       ]
     },
@@ -854,36 +872,40 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Elegy for the End",
-        "The Stringless",
-        "Favonius Warbow",
-        "Skyward Harp"
+        "The Daybreak Chronicles",
+        "Polar Star",
+        "Aqua Simulacra",
+        "Skyward Harp",
+        "Rust"
       ],
       "artifacts": [
+        "A Day Carved From Rising Winds",
+        "Desert Pavilion Chronicle",
         "Viridescent Venerer",
-        "Elegy support build"
+        "2pc Viridescent Venerer + 2pc Emblem of Severed Fate"
       ],
       "talentPriority": [
+        "N.Attack",
         "E.Burst",
         "E.Skill"
       ],
       "constellationPriority": [
         "C2",
-        "C4",
-        "C6"
+        "C6",
+        "C4"
       ],
       "party": [
         {
+          "reaction": "Hexerei",
+          "members": ["Venti", "Faruzan", "Durin", "Nicole"]
+        },
+        {
+          "reaction": "Varka support",
+          "members": ["Varka", "Venti", "Durin", "Nicole"]
+        },
+        {
           "reaction": "Freeze",
           "members": ["Venti", "Ayaka", "Kokomi", "Shenhe"]
-        },
-        {
-          "reaction": "Morgana",
-          "members": ["Venti", "Ganyu", "Mona", "Diona"]
-        },
-        {
-          "reaction": "Hexerei",
-          "members": ["Venti", "Durin", "Nicole", "Prune"]
         }
       ]
     },
@@ -916,15 +938,15 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
+        "Sacrificial Bow",
         "Elegy for the End",
         "Favonius Warbow",
-        "Sacrificial Bow",
-        "Recurve Bow"
+        "Silvershower Heartstrings",
+        "Sequence of Solitude"
       ],
       "artifacts": [
         "Noblesse Oblige",
-        "Tenacity of the Millelith",
-        "2pc HP sets"
+        "2pc Tenacity of the Millelith + 2pc Emblem of Severed Fate"
       ],
       "talentPriority": [
         "E.Skill",
@@ -932,13 +954,12 @@
       ],
       "constellationPriority": [
         "C2",
-        "C5",
         "C6"
       ],
       "party": [
         {
           "reaction": "Freeze",
-          "members": ["Diona", "Ayaka", "Mona", "Venti"]
+          "members": ["Diona", "Furina", "Wriothesley", "Shenhe"]
         },
         {
           "reaction": "Physical",
@@ -979,22 +1000,24 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
+        "Peak Patrol Song",
         "Uraku Misugiri",
         "Cinnabar Spindle",
-        "Primordial Jade Cutter",
+        "Flute of Ezpitzal",
         "Harbinger of Dawn"
       ],
       "artifacts": [
         "Husk of Opulent Dreams",
-        "Golden Troupe"
+        "Golden Troupe",
+        "Celestial Gift"
       ],
       "talentPriority": [
         "E.Skill",
         "E.Burst"
       ],
       "constellationPriority": [
+        "C1",
         "C2",
-        "C3",
         "C6"
       ],
       "party": [
@@ -1041,15 +1064,17 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
+        "Staff of the Scarlet Sands",
+        "Favonius Lance",
         "Staff of Homa",
-        "Primordial Jade Winged Spear",
-        "The Catch",
-        "Favonius Lance"
+        "Dragon's Bane",
+        "Deathmatch"
       ],
       "artifacts": [
         "Noblesse Oblige",
-        "Emblem of Severed Fate",
-        "Blizzard Strayer"
+        "Gilded Dreams",
+        "Blizzard Strayer",
+        "Emblem of Severed Fate"
       ],
       "talentPriority": [
         "E.Burst",
@@ -1057,20 +1082,21 @@
       ],
       "constellationPriority": [
         "C2",
-        "C6"
+        "C5",
+        "C3"
       ],
       "party": [
         {
           "reaction": "Reverse Melt",
-          "members": ["Rosaria", "Kaeya", "Bennett", "Xiangling"]
+          "members": ["Rosaria", "Bennett", "Xiangling", "Escoffier"]
         },
         {
           "reaction": "Freeze",
-          "members": ["Rosaria", "Ayaka", "Kokomi", "Kazuha"]
+          "members": ["Rosaria", "Shenhe", "Furina", "Escoffier"]
         },
         {
           "reaction": "Physical",
-          "members": ["Rosaria", "Eula", "Fischl", "Mika"]
+          "members": ["Rosaria", "Eula", "Furina", "Mika"]
         }
       ]
     },
@@ -1104,36 +1130,39 @@
       ],
       "weapons": [
         "Song of Broken Pines",
+        "Wolf's Gravestone",
         "Beacon of the Reed Sea",
-        "Serpent Spine",
-        "Snow Tombed Starsilver"
+        "Skyward Pride",
+        "The Unforged"
       ],
       "artifacts": [
         "Pale Flame",
-        "2pc Pale Flame + 2pc Bloodstained Chivalry"
+        "2pc Pale Flame + 2pc Bloodstained Chivalry",
+        "Gladiator's Finale",
+        "Emblem of Severed Fate"
       ],
       "talentPriority": [
-        "N.Attack",
         "E.Burst",
+        "N.Attack",
         "E.Skill"
       ],
       "constellationPriority": [
         "C1",
-        "C2",
-        "C6"
+        "C6",
+        "C3"
       ],
       "party": [
         {
           "reaction": "Physical",
-          "members": ["Eula", "Raiden Shogun", "Mika", "Rosaria"]
+          "members": ["Eula", "Mika", "Rosaria", "Bennett"]
         },
         {
-          "reaction": "Double Cryo",
-          "members": ["Eula", "Fischl", "Diona", "Rosaria"]
+          "reaction": "Superconduct",
+          "members": ["Eula", "Raiden Shogun", "Rosaria", "Zhongli"]
         },
         {
-          "reaction": "Hypercarry",
-          "members": ["Eula", "Raiden Shogun", "Bennett", "Mika"]
+          "reaction": "Superconduct",
+          "members": ["Eula", "Kuki Shinobu", "Shenhe", "Yelan"]
         }
       ]
     },
@@ -1152,7 +1181,7 @@
         "Recruit's Insignia (18)",
         "Sergeant's Insignia (30)",
         "Lieutenant's Insignia (36)",
-        "Pseudo Stamens (46)"
+        "Pseudo-Stamens (46)"
       ],
       "talenta": [
         "Mora (4.957.500)",
@@ -1166,37 +1195,38 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
+        "Symphonist of Scents",
         "Favonius Lance",
-        "Rightful Reward",
-        "Prototype Starglitter",
-        "Engulfing Lightning"
+        "Dialogues of the Desert Sages",
+        "Engulfing Lightning",
+        "The Catch"
       ],
       "artifacts": [
         "Noblesse Oblige",
-        "Ocean Hued Clam",
+        "Ocean-Hued Clam",
         "Song of Days Past"
       ],
       "talentPriority": [
-        "E.Skill",
-        "E.Burst"
+        "E.Burst",
+        "E.Skill"
       ],
       "constellationPriority": [
-        "C2",
+        "C6",
         "C4",
-        "C6"
+        "C3"
       ],
       "party": [
         {
-          "reaction": "Eula Physical",
-          "members": ["Mika", "Eula", "Raiden Shogun", "Rosaria"]
+          "reaction": "Physical Superconduct",
+          "members": ["Mika", "Raiden Shogun", "Rosaria", "Eula"]
         },
         {
-          "reaction": "Physical carry",
-          "members": ["Mika", "Razor", "Fischl", "Rosaria"]
+          "reaction": "Physical Shatter",
+          "members": ["Mika", "Fischl", "Xingqiu", "Freminet"]
         },
         {
-          "reaction": "Support",
-          "members": ["Mika", "Wanderer", "Faruzan", "Bennett"]
+          "reaction": "Freeze",
+          "members": ["Mika", "Wriothesley", "Yelan", "Kazuha"]
         }
       ]
     },
@@ -1225,30 +1255,30 @@
         "Firm Arrowhead (18)",
         "Sharp Arrowhead (66)",
         "Weathered Arrowhead (93)",
-        "Eroded Scale Feather (18)",
+        "Eroded Scale-Feather (18)",
         "Crown of Insight (3)"
       ],
       "weapons": [
         "Favonius Sword",
-        "Key of Khaj Nisut",
-        "Freedom Sworn",
-        "Sacrificial Sword",
-        "The Dockhand's Assistant"
+        "Serenity's Call",
+        "Key of Khaj-Nisut",
+        "The Dockhand's Assistant",
+        "Freedom-Sworn"
       ],
       "artifacts": [
         "Noblesse Oblige",
         "Scroll of the Hero of Cinder City",
         "Archaic Petra",
-        "2pc HP sets"
+        "2pc Tenacity of the Millelith + 2pc Emblem of Severed Fate"
       ],
       "talentPriority": [
         "E.Burst",
         "E.Skill"
       ],
       "constellationPriority": [
-        "C1",
         "C2",
-        "C6"
+        "C6",
+        "C1"
       ],
       "party": [
         {
@@ -1260,8 +1290,8 @@
           "members": ["Dahlia", "Wanderer", "Faruzan", "Bennett"]
         },
         {
-          "reaction": "Normal Attack carry",
-          "members": ["Dahlia", "Yoimiya", "Yelan", "Bennett"]
+          "reaction": "Hydro Normal Attack",
+          "members": ["Dahlia", "Kamisato Ayato", "Furina", "Xilonen"]
         }
       ]
     },
@@ -1279,7 +1309,7 @@
         "Frostlamp Flower (168)",
         "Tattered Warrant (18)",
         "Immaculate Warrant (30)",
-        "Frost Etched Warrant (36)",
+        "Frost-Etched Warrant (36)",
         "Cyclic Military Kuuvahki Core (46)"
       ],
       "talenta": [
@@ -1289,16 +1319,16 @@
         "Philosophies of Ballad (114)",
         "Tattered Warrant (18)",
         "Immaculate Warrant (66)",
-        "Frost Etched Warrant (93)",
+        "Frost-Etched Warrant (93)",
         "Eroded Sunfire (18)",
         "Crown of Insight (3)"
       ],
       "weapons": [
         "Athame Artis",
-        "Primordial Jade Cutter",
         "Mistsplitter Reforged",
-        "Wolf Fang",
-        "New Bough"
+        "Primordial Jade Cutter",
+        "The Black Sword",
+        "Wolf-Fang"
       ],
       "artifacts": [
         "Celestial Gift",
@@ -1321,12 +1351,12 @@
           "members": ["Varka", "Durin", "Prune", "Nicole"]
         },
         {
-          "reaction": "Vaporize",
-          "members": ["Durin", "Furina", "Bennett", "Xilonen"]
+          "reaction": "Melt Hexerei",
+          "members": ["Durin", "Lohen", "Nicole", "Bennett"]
         },
         {
-          "reaction": "Melt",
-          "members": ["Durin", "Wriothesley", "Bennett", "Citlali"]
+          "reaction": "Vaporize",
+          "members": ["Durin", "Furina", "Bennett", "Xilonen"]
         }
       ]
     },
@@ -1360,14 +1390,15 @@
       ],
       "weapons": [
         "Gest of the Mighty Wolf",
-        "Skyward Pride",
+        "A Thousand Blazing Suns",
         "Beacon of the Reed Sea",
-        "Serpent Spine"
+        "Serpent Spine",
+        "Prototype Archaic"
       ],
       "artifacts": [
         "A Day Carved From Rising Winds",
-        "Viridescent Venerer",
-        "Celestial Gift"
+        "Desert Pavilion Chronicle",
+        "Shimenawa's Reminiscence"
       ],
       "talentPriority": [
         "E.Skill",
@@ -1423,32 +1454,34 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Calamity Queller",
+        "Disaster and Remorse",
         "Staff of Homa",
-        "Primordial Jade Winged Spear",
-        "Favonius Lance"
+        "Primordial Jade Winged-Spear",
+        "Fractured Halo",
+        "Deathmatch"
       ],
       "artifacts": [
-        "TBA   verify current guide"
+        "A Day Carved From Rising Winds",
+        "Blizzard Strayer",
+        "Marechaussee Hunter"
       ],
       "talentPriority": [
         "E.Skill",
-        "E.Burst",
-        "N.Attack"
+        "E.Burst"
       ],
       "constellationPriority": [
-        "C1",
         "C2",
+        "C1",
         "C6"
       ],
       "party": [
         {
-          "reaction": "Hexerei",
-          "members": ["Lohen", "Durin", "Prune", "Nicole"]
+          "reaction": "Melt Hexerei",
+          "members": ["Lohen", "Durin", "Nicole", "Citlali"]
         },
         {
-          "reaction": "Cryo support",
-          "members": ["Lohen", "Furina", "Escoffier", "Shenhe"]
+          "reaction": "Hexerei",
+          "members": ["Lohen", "Durin", "Prune", "Nicole"]
         },
         {
           "reaction": "Freeze",
@@ -1485,15 +1518,16 @@
         "Crown of Insight (3)"
       ],
       "weapons": [
-        "Angelos' Heptade",
-        "Thrilling Tales of Dragon Slayers",
+        "Angelos' Heptades",
+        "Skyward Atlas",
+        "Memory of Dust",
         "Favonius Codex",
         "Oathsworn Eye"
       ],
       "artifacts": [
         "Viridescent Venerer",
         "Celestial Gift",
-        "Noblesse Oblige"
+        "2pc Gladiator's Finale + 2pc Shimenawa's Reminiscence"
       ],
       "talentPriority": [
         "E.Burst",
@@ -1501,8 +1535,8 @@
       ],
       "constellationPriority": [
         "C2",
-        "C6",
-        "C1"
+        "C1",
+        "C6"
       ],
       "party": [
         {
@@ -1514,8 +1548,8 @@
           "members": ["Prune", "Venti", "Durin", "Nicole"]
         },
         {
-          "reaction": "Aggravate",
-          "members": ["Prune", "Keqing", "Fischl", "Kirara"]
+          "reaction": "Melt Hexerei",
+          "members": ["Prune", "Lohen", "Durin", "Nicole"]
         }
       ]
     }
