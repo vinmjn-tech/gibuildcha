@@ -2,6 +2,150 @@
   "region": "snezhnaya",
   "regionName": "Snezhnaya",
   "characters": [
+        {
+      "name": "Anastasya",
+      "version": "7.3",
+      "element": "cryo",
+      "newcha": "BARU",
+      "banner": "https://paimon.moe/images/characters/full/anastasya.png",
+
+      "materials": [
+        "Mora (420.000)",
+        "Shivada Jade Sliver (1)",
+        "Shivada Jade Fragment (9)",
+        "Shivada Jade Chunk (9)",
+        "Shivada Jade Gemstone (6)",
+        "Shattered Stability Anchor (46)",
+        "Fairy Wormwood (168)",
+        "Chimeric Core (18)",
+        "Symbiotic Chimeric Nucleus (30)",
+        "Prime Chimeric Nexus (36)"
+      ],
+
+      "talenta": [
+        "Mora (4.957.500)",
+        "Chimeric Core (18)",
+        "Symbiotic Chimeric Nucleus (66)",
+        "Prime Chimeric Nexus (93)",
+        "Crown of Insight (3)",
+        "Teachings of Charity (9)",
+        "Guide to Charity (63)",
+        "Philosophies of Charity (114)",
+        "Mask of the Virtuous Doctor (18)"
+      ],
+
+      "weapons": [
+        "Silverdawn",
+        "The First Great Magic",
+        "Jade Vista",
+        "Favonius Warbow",
+        "Kings Squire"
+      ],
+
+      "artifacts": [
+        "Epochal Advent",
+        "Disenchantment in Deep Shadow",
+        "Heart of the Furnace"
+      ],
+
+      "talentPriority": [
+        "E.Skill",
+        "E.Burst"
+      ],
+
+      "constellationPriority": [
+        "C2",
+        "C6"
+      ],
+
+      "party": [
+        {
+          "reaction": "Stellar Conduct",
+          "members": ["Anastasya", "Odette", "Danica", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Conduct Off-field",
+          "members": ["Sandrone", "Anastasya", "Danica", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Swirl",
+          "members": ["Anastasya", "Vesna", "Odette", "Faruzan"]
+        }
+      ]
+    },
+    {
+      "name": "Danica",
+      "version": "7.3",
+      "element": "electro",
+      "newcha": "BARU",
+      "banner": "https://paimon.moe/images/characters/full/danica.png",
+
+      "materials": [
+        "Mora (420.000)",
+        "Vajrada Amethyst Sliver (1)",
+        "Vajrada Amethyst Fragment (9)",
+        "Vajrada Amethyst Chunk (9)",
+        "Vajrada Amethyst Gemstone (6)",
+        "Damaged Flint (46)",
+        "Flockingweed (168)",
+        "Ethereal Glimmershard (18)",
+        "Ethereal Crystal (30)",
+        "Ethereal Crystalscale Stone (36)"
+      ],
+
+      "talenta": [
+        "Mora (4.957.500)",
+        "Ethereal Glimmershard (18)",
+        "Ethereal Crystal (66)",
+        "Ethereal Crystalscale Stone (93)",
+        "Crown of Insight (3)",
+        "Teachings of Glory (9)",
+        "Guide to Glory (63)",
+        "Philosophies of Glory (114)",
+        "Twisted Withered Branch (18)"
+      ],
+
+      "weapons": [
+        "Torrents of Spring",
+        "A Thousand Blazing Suns",
+        "Wolfs Gravestone",
+        "Skyward Pride",
+        "Favonius Greatsword",
+        "Prototype Archaic"
+      ],
+
+      "artifacts": [
+        "Tenacity of the Millelith",
+        "Heart of the Furnace",
+        "Disenchantment in Deep Shadow"
+      ],
+
+      "talentPriority": [
+        "E.Skill",
+        "E.Burst"
+      ],
+
+      "constellationPriority": [
+        "C1",
+        "C2",
+        "C6"
+      ],
+
+      "party": [
+        {
+          "reaction": "Stellar Conduct",
+          "members": ["Sandrone", "Danica", "Anastasya", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Conduct I",
+          "members": ["Cyno", "Danica", "Anastasya", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Conduct II",
+          "members": ["Wriothesley", "Danica", "Odette", "Nicole"]
+        }
+      ]
+    },
     {
       "name": "Vodyanitsa",
       "version": "7.1",
@@ -404,7 +548,6 @@
       "name": "Mitya",
       "version": "7.2",
       "element": "electro",
-      "newcha": "BARU",
       "banner": "https://paimon.moe/images/characters/full/mitya.png",
       
       "materials": [
@@ -483,7 +626,6 @@
       "name": "Valeriy",
       "version": "7.2",
       "element": "electro",
-      "newcha": "BARU",
       "banner": "https://paimon.moe/images/characters/full/valeriy.png",
       
       "materials": [
