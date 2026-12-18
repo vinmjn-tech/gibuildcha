@@ -2,7 +2,7 @@
   "region": "snezhnaya",
   "regionName": "Snezhnaya",
   "characters": [
-        {
+    {
       "name": "Anastasya",
       "version": "7.3",
       "element": "cryo",
@@ -31,21 +31,24 @@
         "Teachings of Charity (9)",
         "Guide to Charity (63)",
         "Philosophies of Charity (114)",
-        "Mask of the Virtuous Doctor (18)"
+        "Effulgent Illusions Crown (18)"
       ],
 
       "weapons": [
         "Silverdawn",
-        "The First Great Magic",
         "Jade Vista",
+        "Amos Bow",
+        "Aqua Simulacra",
+        "Breezeborne Refrain",
         "Favonius Warbow",
+        "The First Great Magic",
         "Kings Squire"
       ],
 
       "artifacts": [
         "Epochal Advent",
         "Disenchantment in Deep Shadow",
-        "Heart of the Furnace"
+        "Tenacity of the Millelith"
       ],
 
       "talentPriority": [
@@ -61,7 +64,11 @@
       "party": [
         {
           "reaction": "Stellar Conduct",
-          "members": ["Anastasya", "Odette", "Danica", "Yae Miko"]
+          "members": ["Anastasya", "Odette", "Alyosha", "Danica"]
+        },
+        {
+          "reaction": "Stellar Conduct Wriothesley",
+          "members": ["Danica", "Wriothesley", "Odette", "Anastasya"]
         },
         {
           "reaction": "Stellar Conduct Off-field",
@@ -107,16 +114,16 @@
 
       "weapons": [
         "Torrents of Spring",
-        "A Thousand Blazing Suns",
-        "Wolfs Gravestone",
-        "Skyward Pride",
         "Favonius Greatsword",
+        "Skyward Pride",
+        "Wolfs Gravestone",
+        "A Thousand Blazing Suns",
         "Prototype Archaic"
       ],
 
       "artifacts": [
-        "Tenacity of the Millelith",
         "Heart of the Furnace",
+        "Tenacity of the Millelith",
         "Disenchantment in Deep Shadow"
       ],
 
@@ -134,14 +141,22 @@
       "party": [
         {
           "reaction": "Stellar Conduct",
-          "members": ["Sandrone", "Danica", "Anastasya", "Yae Miko"]
+          "members": ["Anastasya", "Odette", "Alyosha", "Danica"]
         },
         {
           "reaction": "Stellar Conduct I",
-          "members": ["Cyno", "Danica", "Anastasya", "Yae Miko"]
+          "members": ["Danica", "Wriothesley", "Odette", "Anastasya"]
         },
         {
           "reaction": "Stellar Conduct II",
+          "members": ["Sandrone", "Danica", "Anastasya", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Conduct III",
+          "members": ["Cyno", "Danica", "Anastasya", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Conduct IV",
           "members": ["Wriothesley", "Danica", "Odette", "Nicole"]
         }
       ]
@@ -151,7 +166,7 @@
       "version": "7.1",
       "element": "hydro",
       "banner": "https://paimon.moe/images/characters/full/vodyanitsa.png",
-      
+
       "materials": [
         "Mora (420.000)",
         "Varunada Lazurite Sliver (1)",
@@ -164,7 +179,7 @@
         "Symbiotic Chimeric Nucleus (30)",
         "Prime Chimeric Nexus (36)"
       ],
-      
+
       "talenta": [
         "Mora (4.957.500)",
         "Chimeric Core (18)",
@@ -176,32 +191,33 @@
         "Philosophies of Fortitude (114)",
         "Madmans Restraint (18)"
       ],
-      
+
       "weapons": [
         "Hymn of the Maelstrom",
+        "Thrilling Tales of Dragon Slayers",
         "Jadefalls Splendor",
         "Everlasting Moonglow",
         "Prototype Amber",
-        "Thrilling Tales of Dragon Slayers"
+        "Ashgraven Drinking Horn"
       ],
-      
+
       "artifacts": [
         "Tenacity of the Millelith",
-        "Song of Days Past",
-        "instructor"
+        "Vourukashas Glow",
+        "Song of Days Past"
       ],
-      
+
       "talentPriority": [
         "E.Skill",
         "E.Burst"
       ],
-      
+
       "constellationPriority": [
         "C1",
         "C2",
         "C6"
       ],
-      
+
       "party": [
         {
           "reaction": "Stellar I",
@@ -209,7 +225,15 @@
         },
         {
           "reaction": "Stellar II",
+          "members": ["Vodyanitsa", "Vesna", "Odette", "Qiqi"]
+        },
+        {
+          "reaction": "Stellar III",
           "members": ["Vodyanitsa", "Yumemizuki Mizuki", "Faruzan", "Odette"]
+        },
+        {
+          "reaction": "Stellar Conduct",
+          "members": ["Vodyanitsa", "Sandrone", "Yae Miko", "Odette"]
         },
         {
           "reaction": "Stellar Free",
@@ -226,96 +250,108 @@
       ]
     },
     {
-  "name": "Arlecchino",
-  "version": "4.6",
-  "element": "pyro",
-  "banner": "https://paimon.moe/images/characters/full/arlecchino.png",
-  "materials": [
-    "Mora (420.000)",
-    "Agnidus Agate Sliver (1)",
-    "Agnidus Agate Fragment (9)",
-    "Agnidus Agate Chunk (9)",
-    "Agnidus Agate Gemstone (6)",
-    "Fragment of a Golden Melody (46)",
-    "Rainbow Rose (168)",
-    "Recruit's Insignia (18)",
-    "Sergeant's Insignia (30)",
-    "Lieutenant's Insignia (36)"
-  ],
-  "talenta": [
-    "Mora (4.957.500)",
-    "Teachings of Order (9)",
-    "Guide to Order (63)",
-    "Philosophies of Order (114)",
-    "Crown of Insight (3)",
-    "Recruit's Insignia (18)",
-    "Sergeant's Insignia (66)",
-    "Lieutenant's Insignia (93)",
-    "Fading Candle (18)"
-  ],
-  "weapons": [
-    "Crimson Moon's Semblance",
-    "Primordial Jade Winged Spear",
-    "Staff of Homa",
-    "Staff of the Scarlet Sands",
-    "Deathmatch",
-    "Ballad of the Fjords",
-    "White Tassel",
-    "Missive Windspear"
-  ],
-  "artifacts": [
-    "Fragment of Harmonic Whimsy",
-    "Gladiator's Finale",
-    "Echoes of an Offering",
-    "Crimson Witch of Flames",
-    "Gilded Dreams"
-  ],
-  "talentPriority": [
-    "Normal Attack",
-    "E.Skill",
-    "E.Burst"
-  ],
-  "constellationPriority": [
-    "C1",
-    "C2",
-    "C6"
-  ],
-  "party": [
-    {
-      "reaction": "Vaporize",
-      "members": [
-        "Arlecchino",
-        "Yelan",
-        "Bennett",
-        "Kazuha"
+      "name": "Arlecchino",
+      "version": "4.6",
+      "element": "pyro",
+      "banner": "https://paimon.moe/images/characters/full/arlecchino.png",
+      "materials": [
+        "Mora (420.000)",
+        "Agnidus Agate Sliver (1)",
+        "Agnidus Agate Fragment (9)",
+        "Agnidus Agate Chunk (9)",
+        "Agnidus Agate Gemstone (6)",
+        "Fragment of a Golden Melody (46)",
+        "Rainbow Rose (168)",
+        "Recruit's Insignia (18)",
+        "Sergeant's Insignia (30)",
+        "Lieutenant's Insignia (36)"
+      ],
+      "talenta": [
+        "Mora (4.957.500)",
+        "Teachings of Order (9)",
+        "Guide to Order (63)",
+        "Philosophies of Order (114)",
+        "Crown of Insight (3)",
+        "Recruit's Insignia (18)",
+        "Sergeant's Insignia (66)",
+        "Lieutenant's Insignia (93)",
+        "Fading Candle (18)"
+      ],
+      "weapons": [
+        "Crimson Moon's Semblance",
+        "Primordial Jade Winged Spear",
+        "Staff of the Scarlet Sands",
+        "Staff of Homa",
+        "Lumidouce Elegy",
+        "Calamity Queller",
+        "Vortex Vanquisher",
+        "Deathmatch",
+        "White Tassel",
+        "Ballad of the Fjords"
+      ],
+      "artifacts": [
+        "Fragment of Harmonic Whimsy",
+        "Gladiator's Finale",
+        "Desert Pavilion Chronicle",
+        "Echoes of an Offering",
+        "Crimson Witch of Flames",
+        "Marechaussee Hunter"
+      ],
+      "talentPriority": [
+        "Normal Attack",
+        "E.Skill",
+        "E.Burst"
+      ],
+      "constellationPriority": [
+        "C1",
+        "C2",
+        "C6"
+      ],
+      "party": [
+        {
+          "reaction": "Melt",
+          "members": [
+            "Arlecchino",
+            "Citlali",
+            "Xilonen",
+            "Bennett"
+          ]
+        },
+        {
+          "reaction": "Melt II",
+          "members": [
+            "Arlecchino",
+            "Citlali",
+            "Xilonen",
+            "Kazuha"
+          ]
+        },
+        {
+          "reaction": "Vaporize",
+          "members": [
+            "Arlecchino",
+            "Yelan",
+            "Bennett",
+            "Kazuha"
+          ]
+        },
+        {
+          "reaction": "Overload",
+          "members": [
+            "Arlecchino",
+            "Chevreuse",
+            "Fischl",
+            "Bennett"
+          ]
+        }
       ]
     },
-    {
-      "reaction": "Overload",
-      "members": [
-        "Arlecchino",
-        "Chevreuse",
-        "Fischl",
-        "Bennett"
-      ]
-    },
-    {
-      "reaction": "Melt",
-      "members": [
-        "Arlecchino",
-        "Citlali",
-        "Bennett",
-        "Sucrose"
-      ]
-    }
-  ]
-},
     {
       "name": "Alyosha",
       "version": "7.0",
       "element": "electro",
       "banner": "https://paimon.moe/images/characters/full/alyosha.png",
-      
+
       "materials": [
         "Mora (420.000)",
         "Vajrada Amethyst Sliver (1)",
@@ -328,7 +364,7 @@
         "Symbiotic Chimeric Nucleus (30)",
         "Prime Chimeric Nexus (36)"
       ],
-      
+
       "talenta": [
         "Mora (4.957.500)",
         "Chimeric Core (18)",
@@ -340,38 +376,53 @@
         "Philosophies of Fortitude (114)",
         "Elixir of the Heretic (18)"
       ],
-      
+
       "weapons": [
         "Engulfing Lightning",
-        "Skyward Spine",
         "Favonius Lance",
-        "Song of the Vigil",
         "Tamayuratei no Ohanashi",
-        "The Catch"
+        "Song of the Vigil",
+        "Skyward Spine",
+        "The Catch",
+        "Symphonist of Scents",
+        "Frostbreath"
       ],
-      
+
       "artifacts": [
         "Noblesse Oblige",
         "Heart of the Furnace",
-        "Instructor"
+        "Gladiators Finale",
+        "A Day Carved From Rising Winds"
       ],
-      
+
       "talentPriority": [
-        "E.Skill",
-        "E.Burst"
+        "E.Burst",
+        "E.Skill"
       ],
-      
+
       "constellationPriority": [
         "C1",
         "C2",
         "C4",
         "C6"
       ],
-      
+
       "party": [
         {
           "reaction": "Sandrone Stellar",
           "members": ["Alyosha", "Sandrone", "Odette", "Yae Miko"]
+        },
+        {
+          "reaction": "Sandrone Stellar II",
+          "members": ["Alyosha", "Sandrone", "Odette", "Qiqi"]
+        },
+        {
+          "reaction": "Anastasya Stellar",
+          "members": ["Alyosha", "Anastasya", "Odette", "Danica"]
+        },
+        {
+          "reaction": "Cyno Stellar",
+          "members": ["Alyosha", "Cyno", "Mitya", "Odette"]
         },
         {
           "reaction": "Spread",
@@ -392,7 +443,7 @@
       "version": "7.0",
       "element": "cryo",
       "banner": "https://paimon.moe/images/characters/full/odette.png",
-      
+
       "materials": [
         "Mora (420.000)",
         "Shivada Jade Sliver (1)",
@@ -405,7 +456,7 @@
         "Ethereal Crystal (30)",
         "Ethereal Crystalscale Stone (36)"
       ],
-      
+
       "talenta": [
         "Mora (4.957.500)",
         "Ethereal Glimmershard (18)",
@@ -417,39 +468,47 @@
         "Philosophies of Charity (114)",
         "Twisted Withered Branch (18)"
       ],
-      
+
       "weapons": [
         "Whitelake Frostfeather",
-        "Exaiphanes Blade",
         "Azurelight",
         "Freedom Sworn",
-        "Emberwell",
         "Finale of the Deep",
-        "Heretics Molten Blade",
-        "Harbinger of Dawn"
+        "Emberwell",
+        "Aquila Favonia",
+        "Harbinger of Dawn",
+        "Xiphos Moonlight",
+        "Exaiphanes Blade",
+        "Silver Light"
       ],
-      
+
       "artifacts": [
         "Heart of the Furnace",
         "Disenchantment in Deep Shadow",
-        "Gilded Dreams"
+        "Epochal Advent",
+        "Gladiators Finale",
+        "A Day Carved From Rising Winds"
       ],
-      
+
       "talentPriority": [
         "Skill",
         "Burst"
       ],
-      
+
       "constellationPriority": [
         "C2",
         "C6",
         "C4"
       ],
-      
+
       "party": [
         {
           "reaction": "Sandrone",
           "members": ["Odette", "Sandrone", "Yae Miko", "Alyosha"]
+        },
+        {
+          "reaction": "Sandrone II",
+          "members": ["Odette", "Sandrone", "Qiqi", "Alyosha"]
         },
         {
           "reaction": "Mizuki",
@@ -457,11 +516,11 @@
         },
         {
           "reaction": "Cyno",
-          "members": ["Odette", "Cyno", "Yae Miko", "Nicole"]
+          "members": ["Odette", "Cyno", "Mitya", "Alyosha"]
         },
         {
           "reaction": "Wriothesley",
-          "members": ["Odette", "Wriothesley", "Nicole", "Yae Miko"]
+          "members": ["Odette", "Wriothesley", "Danica", "Anastasya"]
         },
         {
           "reaction": "Free Team",
@@ -474,7 +533,7 @@
       "version": "7.1",
       "element": "anemo",
       "banner": "https://paimon.moe/images/characters/full/vesna.png",
-      
+
       "materials": [
         "Mora (420.000)",
         "Vayuda Turquoise Sliver (1)",
@@ -487,7 +546,7 @@
         "Ethereal Crystal (30)",
         "Ethereal Crystalscale Stone (36)"
       ],
-      
+
       "talenta": [
         "Mora (4.957.500)",
         "Ethereal Glimmershard (18)",
@@ -499,32 +558,36 @@
         "Philosophies of Glory (114)",
         "Profaned Sprout (18)"
       ],
-      
+
       "weapons": [
         "Beyond the Chrysalis",
         "Whitelake Frostfeather",
         "Azurelight",
         "Emberwell",
-        "Heretics Molten Blade"
+        "Heretics Molten Blade",
+        "Absolution",
+        "New Bough"
       ],
-      
+
       "artifacts": [
         "Scarlet Proof",
-        "Viridescent Venerer"
+        "Viridescent Venerer",
+        "Gladiators Finale",
+        "A Day Carved From Rising Winds"
       ],
-      
+
       "talentPriority": [
         "E.Skill",
         "E.Burst"
       ],
-      
+
       "constellationPriority": [
         "C1",
         "C2",
         "C4",
         "C6"
       ],
-      
+
       "party": [
         {
           "reaction": "Premium",
@@ -533,6 +596,10 @@
         {
           "reaction": "Premium II",
           "members": ["Vesna", "Odette", "Vodyanitsa", "Traveler"]
+        },
+        {
+          "reaction": "Premium III",
+          "members": ["Vesna", "Odette", "Vodyanitsa", "Qiqi"]
         },
         {
           "reaction": "Free Team",
@@ -549,7 +616,7 @@
       "version": "7.2",
       "element": "electro",
       "banner": "https://paimon.moe/images/characters/full/mitya.png",
-      
+
       "materials": [
         "Mora (420.000)",
         "Vajrada Amethyst Sliver (1)",
@@ -562,7 +629,7 @@
         "Symbiotic Chimeric Nucleus (30)",
         "Prime Chimeric Nexus (36)"
       ],
-      
+
       "talenta": [
         "Mora (4.957.500)",
         "Chimeric Core (18)",
@@ -574,7 +641,7 @@
         "Philosophies of Charity (114)",
         "Mask of the Virtuous Doctor (18)"
       ],
-      
+
       "weapons": [
         "Starsealed Edict",
         "Reliquary of Truth",
@@ -585,31 +652,45 @@
         "Etherlight Spindlelute",
         "Wandering Evenstar"
       ],
-      
+
       "artifacts": [
         "Gilded Dreams",
         "Disenchantment in Deep Shadow",
+        "Wanderers Troupe",
         "Tenacity of the Millelith"
       ],
-      
+
       "talentPriority": [
         "Normal Attack",
+        "E.Burst",
         "E.Skill"
       ],
-      
+
       "constellationPriority": [
         "C1",
         "C2",
         "C5"
       ],
-      
+
       "party": [
         {
           "reaction": "Stellar Conduct",
-          "members": ["Mitya", "Sandrone", "Odette", "Yae Miko"]
+          "members": ["Mitya", "Sandrone", "Odette", "Alyosha"]
         },
         {
           "reaction": "Stellar Conduct I",
+          "members": ["Mitya", "Cyno", "Odette", "Alyosha"]
+        },
+        {
+          "reaction": "Stellar Conduct II",
+          "members": ["Mitya", "Odette", "Sucrose", "Valeriy"]
+        },
+        {
+          "reaction": "Stellar Conduct III",
+          "members": ["Mitya", "Sandrone", "Odette", "Yae Miko"]
+        },
+        {
+          "reaction": "Stellar Conduct IV",
           "members": ["Mitya", "Wriothesley", "Odette", "Nicole"]
         },
         {
@@ -627,24 +708,24 @@
       "version": "7.2",
       "element": "electro",
       "banner": "https://paimon.moe/images/characters/full/valeriy.png",
-      
+
       "materials": [
         "Mora (420.000)",
         "Vajrada Amethyst Sliver (1)",
         "Vajrada Amethyst Fragment (9)",
         "Vajrada Amethyst Chunk (9)",
         "Vajrada Amethyst Gemstone (6)",
-        "Severed Tail Of the Skyroamer (46)",
+        "Severed Tail of the Skyroamer (46)",
         "Fairy Wormwood (168)",
-        "Ethereal Crystal (18)",
-        "Ethereal Glimmershard (30)",
+        "Ethereal Glimmershard (18)",
+        "Ethereal Crystal (30)",
         "Ethereal Crystalscale Stone (36)"
       ],
-      
+
       "talenta": [
         "Mora (4.957.500)",
-        "Ethereal Crystal (18)",
-        "Ethereal Glimmershard (66)",
+        "Ethereal Glimmershard (18)",
+        "Ethereal Crystal (66)",
         "Ethereal Crystalscale Stone (93)",
         "Crown of Insight (3)",
         "Teachings of Glory (9)",
@@ -652,51 +733,46 @@
         "Philosophies of Glory (114)",
         "Counterfeit Resin (18)"
       ],
-      
+
       "weapons": [
-        "Starsealed Edict",
-        "Reliquary of Truth",
-        "Lost Prayer to the Sacred Winds",
-        "Dawning Frost",
-        "Winters Heavy Heart",
-        "The Widsith",
-        "Etherlight Spindlelute",
-        "Wandering Evenstar"
+        "Summit Shaper",
+        "Aquila Favonia",
+        "Skyward Blade",
+        "Calamity of Eshu",
+        "Moonweavers Dawn",
+        "Finale of the Deep",
+        "Mistsplitter Reforged",
+        "Azurelight",
+        "Sturdy Bone",
+        "Favonius Sword"
       ],
-      
+
       "artifacts": [
-        "Gilded Dreams",
-        "Disenchantment in Deep Shadow",
-        "Tenacity of the Millelith"
+        "A Day Carved From Rising Winds",
+        "Heart of the Furnace",
+        "Gladiators Finale",
+        "Shimenawas Reminiscence"
       ],
-      
+
       "talentPriority": [
         "Normal Attack",
-        "E.Skill"
+        "E.Skill",
+        "E.Burst"
       ],
-      
+
       "constellationPriority": [
-        "C1",
         "C2",
-        "C5"
+        "C6"
       ],
-      
+
       "party": [
         {
           "reaction": "Stellar Conduct",
-          "members": ["Valeriy", "Odette", "Mitya", "Yae Miko"]
+          "members": ["Valeriy", "Cyno", "Mitya", "Odette"]
         },
         {
           "reaction": "Stellar Conduct I",
-          "members": ["Valeriy", "Alyosha", "Odette", "Cyno"]
-        },
-        {
-          "reaction": "Electro overload",
-          "members": ["Valeriy", "Nicole", "Clorinde", "Durin"]
-        },
-        {
-          "reaction": "Lunar Bloom",
-          "members": ["Valeriy", "Lauma", "Nefer", "Columbina"]
+          "members": ["Valeriy", "Mitya", "Odette", "Sucrose"]
         }
       ]
     }
